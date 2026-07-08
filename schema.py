@@ -6,5 +6,5 @@ class Passenger(BaseModel):
     pclass:int
     sex: str
 
-    age=Optional[float]=None
+    age:Optional[float]=None
     fare:Optional[float]=None
